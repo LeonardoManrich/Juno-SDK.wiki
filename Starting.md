@@ -69,4 +69,4 @@ $result = $request->result;
 
 ```
 
-> Use ```$reason_phrase``` e ```$status_code``` para tratar possíveis erros tais como: cartão inválido, cartão sem saldo, etc...
+> Use ```$reason_phrase``` e ```$status_code``` para tratar possíveis erros.

@@ -22,7 +22,7 @@ $environment = new SandboxEnvironment($clientId, $clientSecret, $secretToken);
 $juno = new JunoClient($environment);
 
 echo '<pre>';
-var_dump($juno->execute(new \Webgopher\Juno\Api\Balance\Balance()));
+var_dump($juno->execute(new \Webgopher\Juno\Api\Balance\Balance())); //https://dev.juno.com.br/api/v2#operation/getBalance
 ```
 O código acima resultará nisso:
 

@@ -1,7 +1,7 @@
 As chamadas feitas vão sempre te retornar o status http, headers, reason_phrase e o resultado.
 > O status_code só retornará um código http em caso de falha de comunicação com o servidor ou sucesso.
 > Caso seja algum erro referente a api, será o código do erro que está documentado nela.
-> Você pode ver os códigos de erros aqui: [Juno códigos de erros](https://integracao.juno.com.br/docs/error-codes/?target=_blank)
+> Você pode ver os códigos de erros aqui: <a href="https://integracao.juno.com.br/docs/error-codes/" target="_blank"> Juno códigos de erros </a> 
 - Exemplo: 
 
 ```php 
